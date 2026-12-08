@@ -495,7 +495,7 @@
 											"top": 383,
 											"width": 672.66455078125,
 											"height": 13,
-											"text": "GiangVienCoHuu"
+											"text": "GiangVienBienChe"
 										},
 										{
 											"_type": "LabelView",
@@ -625,7 +625,7 @@
 											"top": 444,
 											"width": 672.66455078125,
 											"height": 13,
-											"text": "+GiangVienCoHuu()",
+											"text": "+GiangVienBienChe()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -643,7 +643,7 @@
 											"top": 459,
 											"width": 672.66455078125,
 											"height": 13,
-											"text": "+GiangVienCoHuu(maGV: String, hoTen: String, soGioDay: int, luongCung: double, soGioQuyDinh: int)",
+											"text": "+GiangVienBienChe(maGV: String, hoTen: String, soGioDay: int, luongCung: double, soGioQuyDinh: int)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -963,7 +963,7 @@
 											"top": 383,
 											"width": 587.3837890625,
 											"height": 13,
-											"text": "GiangVienThinhGiang"
+											"text": "GiangVienHopDong"
 										},
 										{
 											"_type": "LabelView",
@@ -1075,7 +1075,7 @@
 											"top": 429,
 											"width": 587.3837890625,
 											"height": 13,
-											"text": "+GiangVienThinhGiang()",
+											"text": "+GiangVienHopDong()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1093,7 +1093,7 @@
 											"top": 444,
 											"width": 587.3837890625,
 											"height": 13,
-											"text": "+GiangVienThinhGiang(maGV: String, hoTen: String, soGioDay: int, noiCongTac: String)",
+											"text": "+GiangVienhopDong(maGV: String, hoTen: String, soGioDay: int, noiCongTac: String)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1606,7 +1606,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "GiangVienCoHuu",
+					"name": "GiangVienBienChe",
 					"ownedElements": [
 						{
 							"_type": "UMLGeneralization",
@@ -1651,7 +1651,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiEgWVbw5HdJQ="
 							},
-							"name": "GiangVienCoHuu"
+							"name": "GiangVienBienChe"
 						},
 						{
 							"_type": "UMLOperation",
@@ -1659,7 +1659,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiEgWVbw5HdJQ="
 							},
-							"name": "GiangVienCoHuu",
+							"name": "GiangVienBienChe",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -1848,7 +1848,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "GiangVienThinhGiang",
+					"name": "GiangVienHopDong",
 					"ownedElements": [
 						{
 							"_type": "UMLGeneralization",
@@ -1883,7 +1883,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiEgWVcQ5dxLc="
 							},
-							"name": "GiangVienThinhGiang"
+							"name": "GiangVienHopDong"
 						},
 						{
 							"_type": "UMLOperation",
@@ -1891,7 +1891,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiEgWVcQ5dxLc="
 							},
-							"name": "GiangVienThinhGiang",
+							"name": "GiangVienhopDong",
 							"parameters": [
 								{
 									"_type": "UMLParameter",

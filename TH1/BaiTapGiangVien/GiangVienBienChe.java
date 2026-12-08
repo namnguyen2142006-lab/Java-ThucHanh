@@ -1,13 +1,13 @@
 package baitapgiangvien;
 
-public class GiangVienCoHuu extends GiangVien {
+public class GiangVienBienChe extends GiangVien {
     private double luongCung;
     private int soGioQuyDinh;
 
-    public GiangVienCoHuu() {
+    public GiangVienBienChe() {
     }
 
-    public GiangVienCoHuu(String maGV, String hoTen, int soGioDay, double luongCung, int soGioQuyDinh) {
+    public GiangVienBienChe(String maGV, String hoTen, int soGioDay, double luongCung, int soGioQuyDinh) {
         super(maGV, hoTen, soGioDay);
         this.luongCung = luongCung;
         this.soGioQuyDinh = soGioQuyDinh;
@@ -29,6 +29,7 @@ public class GiangVienCoHuu extends GiangVien {
         this.soGioQuyDinh = soGioQuyDinh;
     }
 
+    // Phải dùng getSoGioDay() thay vì gọi thẳng soGioDay
     public double tinhLuong() {
         if (getSoGioDay() > soGioQuyDinh) {
             int gioVuot = getSoGioDay() - soGioQuyDinh;
@@ -38,7 +39,8 @@ public class GiangVienCoHuu extends GiangVien {
         }
     }
 
+    // Phải dùng getMaGV() và getHoTen()
     public void hienThi() {
-        System.out.println("GV Co Huu: " + getMaGV() + " - " + getHoTen() + " - Luong: " + tinhLuong());
+        System.out.println("GV Bien Che: " + getMaGV() + " - " + getHoTen() + " - Luong: " + tinhLuong());
     }
 }

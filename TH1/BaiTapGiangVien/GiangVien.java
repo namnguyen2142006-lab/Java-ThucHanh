@@ -1,6 +1,7 @@
 package baitapgiangvien;
 
 public class GiangVien {
+    // Đổi toàn bộ sang private (của riêng lớp cha)
     private String maGV;
     private String hoTen;
     private int soGioDay;
@@ -14,6 +15,7 @@ public class GiangVien {
         this.soGioDay = soGioDay;
     }
 
+    // Các hàm Get và Set này rất quan trọng để lớp con lấy được dữ liệu
     public String getMaGV() {
         return maGV;
     }
